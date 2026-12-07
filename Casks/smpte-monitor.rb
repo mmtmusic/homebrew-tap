@@ -7,7 +7,7 @@ cask "smpte-monitor" do
   desc "Native macOS SMPTE timecode display supporting Audio LTC and MTC"
   homepage "https://github.com/mmtmusic/SMPTE-Monitor"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SMPTE Monitor.app"
 
