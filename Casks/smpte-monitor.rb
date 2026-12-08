@@ -1,15 +1,11 @@
 cask "smpte-monitor" do
-  version "0.1.0-beta"
-  sha256 "4b0c1e282c5ff804562e69fab1c11fe0a5751d7f1fe0f97bbb09ebd1c2ed1763"
+  version "0.2.0-beta"
+  sha256 "786eef93790f0448db918ddab4d5dc897e50c07e48ddf526e2292e62d8c09636"
 
   url "https://github.com/mmtmusic/SMPTE-monitor/releases/download/v#{version}/SMPTE_Monitor_Installer.dmg"
   name "SMPTE Monitor"
-  desc "Native macOS SMPTE timecode display supporting Audio LTC and MTC"
+  desc "Native macOS SMPTE LTC and MTC timecode monitor with Wi-Fi remote display"
   homepage "https://github.com/mmtmusic/SMPTE-monitor"
 
-  depends_on macos: :ventura
-
   app "SMPTE Monitor.app"
-
-  zap trash: "~/Library/Preferences/com.mmtmusic.SMPTEMonitor.plist"
 end
