@@ -1,6 +1,6 @@
 cask "smpte-monitor" do
-  version "0.2.0-beta"
-  sha256 "786eef93790f0448db918ddab4d5dc897e50c07e48ddf526e2292e62d8c09636"
+  version "0.2.1-beta"
+  sha256 "fca3b8ce5f9f0d12cb2d99ff8d0437b9081314970c28115d9bf4eaa6bfaaf571"
 
   url "https://github.com/mmtmusic/SMPTE-monitor/releases/download/v#{version}/SMPTE_Monitor_Installer.dmg"
   name "SMPTE Monitor"
